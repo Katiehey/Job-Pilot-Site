@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job-Pilot Web</title>
+<style>
+  :root { color-scheme: light dark; --bg:#faf8f3; --fg:#1f2a24; --card:#fff; --line:#d9d5c8; --accent:#2f6b3f; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141a16; --fg:#e8ece8; --card:#1c241f; --line:#34413a; --accent:#6fbf86; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.55 Georgia, "Iowan Old Style", serif; }
+  main { max-width:640px; margin:0 auto; padding:18px 16px 60px; }
+  h1 { font-size:1.7rem; line-height:1.2; } h2 { font-size:1.15rem; margin-top:1.6rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:14px 0; }
+  ol li, ul li { margin:6px 0; }
+  a { color:var(--accent); }
+  a.go { display:inline-block; background:var(--accent); color:#fff; padding:14px 20px; border-radius:10px; text-decoration:none; font:700 1rem system-ui,sans-serif; margin:10px 0; }
+  .small { font-size:.9rem; opacity:.8; }
+  footer { margin-top:2.5rem; border-top:1px solid var(--line); padding-top:12px; font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Job-Pilot Web</h1>
+  <p>Job-Pilot Web is a small, free job-search helper made by <b>Kutlwano Melamu</b> for friends and family. It helps you write a CV and cover letter from your own real experience, finds job adverts, and sends you updates on Telegram. It is private and by invitation only.</p>
+  <p>Your CV, job lists and keys stay in your own Google account. The person who made the app does not receive them. Read the <a href="privacy.html">privacy policy</a> for the details.</p>
+
+  <h2>Before you open the app: what Google will show you</h2>
+  <p>When you open the app, Google will show a warning screen. This explains why, and exactly what to tap. It takes two minutes.</p>
+
+  <h2>Why is there a warning?</h2>
+  <p>Google shows this warning for any app it has not personally reviewed. Its review is built for large companies: it needs a company website and takes months. Job-Pilot is a small private tool shared with a few people, so it has not been through that review.</p>
+  <p>It does not mean something has been detected. It does mean Google cannot vouch for the app, so only continue because you trust the person who invited you.</p>
+
+  <h2>What you will do</h2>
+  <div class="card">
+    <ol>
+      <li>Tap the link you were sent.</li>
+      <li>Choose your Google account.</li>
+      <li>You will see a message like <b>"Google hasn't verified this app"</b>. Tap <b>Advanced</b> (a small link, often at the bottom left).</li>
+      <li>Tap <b>Go to Job-Pilot Web (unsafe)</b>. "Unsafe" is Google's standard wording for any unreviewed app.</li>
+      <li>You will see a list of permissions with tick boxes. Leave them all ticked, then tap <b>Continue</b>. (Wording may differ slightly on your phone.)</li>
+      <li>Type the invitation code you were sent.</li>
+    </ol>
+  </div>
+
+  <h2>What you are allowing, in plain words</h2>
+  <ul>
+    <li>Make and edit <b>its own files</b> in your Google Drive. It cannot open your other files.</li>
+    <li>Run on a timer, so your Telegram bot can reply.</li>
+    <li>Talk to Telegram and to job-search services using keys you provide.</li>
+    <li>Send an email from your Gmail <b>only if you turn it on and tap confirm</b> each time.</li>
+  </ul>
+  <p><b>It cannot</b> read your inbox, your other Drive files or your phone. Nothing goes to an employer unless you tap confirm.</p>
+
+  <h2>Can I undo it?</h2>
+  <p>Yes. Inside the app, the <b>Remove my data and revoke access</b> button deletes everything the app made and takes back the permission. You can also remove it yourself at any time at <b>myaccount.google.com/permissions</b>.</p>
+
+  <h2>If you unticked something by mistake</h2>
+  <p>The app will tell you which permission is missing and show a button to allow it again.</p>
+
+  <a class="go" href="APP_LINK_HERE">Open Job-Pilot Web</a>
+  <p class="small">Something not matching this page? Stop, and message the person who invited you.</p>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a> &middot; Contact: <a href="mailto:kutlwanomelamu93@gmail.com">CONTACT</a>
+  </footer>
+</main>
+</body>
+</html>
