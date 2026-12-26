@@ -22,7 +22,7 @@
 <main>
   <h1>Job-Pilot Web</h1>
   <p>Job-Pilot Web is a small, free job-search helper made by <b>Kutlwano Melamu</b> for friends and family. It helps you write a CV and cover letter from your own real experience, finds job adverts, and sends you updates on Telegram. It is private and by invitation only.</p>
-  <p>Your CV, job lists and keys stay in your own Google account. The person who made the app does not receive them. Read the <a href="privacy.html">privacy policy</a> for the details.</p>
+  <p>Your saved facts, job lists and keys are kept in your own Google account. The person who made the app does not receive them. Your CV text is sent to Google's Gemini AI; on a free key, Google may use it to improve its products and human reviewers may read it. Read the <a href="privacy.html">privacy policy</a> for the details.</p>
 
   <h2>Before you open the app: Google's warning</h2>
   <p>Google may show an unverified-app warning because this OAuth project has not completed Google's review. The warning describes Google's review status; it is not an independent security check of this app. Continue only if you trust the person who invited you and understand the permissions on the next screen.</p>
@@ -36,7 +36,7 @@
       <li>Tap the link you were sent.</li>
       <li>Choose your Google account.</li>
       <li>You will see a message like <b>"Google hasn't verified this app"</b>. Tap <b>Advanced</b> (a small link, often at the bottom left).</li>
-      <li>Tap <b>Go to Job-Pilot Web (unsafe)</b>. Google shows this warning because the app's requested OAuth scopes have not completed Google's review. Continue only if you trust the person who invited you and understand the permissions.</li>
+      <li>Tap <b>Go to Job-Pilot Web (unsafe)</b> only if you trust the app and understand its permissions. Google has not verified this app.</li>
       <li>You will see a list of permissions with tick boxes. Leave them all ticked, then tap <b>Continue</b>. (Wording may differ slightly on your phone.)</li>
       <li>Type the invitation code you were sent.</li>
     </ol>
@@ -47,6 +47,7 @@
     <li>Make and edit <b>its own files</b> in your Google Drive. It cannot open your other files.</li>
     <li>Run on a timer, so your Telegram bot can reply.</li>
     <li>Talk to Telegram and to job-search services using keys you provide.</li>
+    <li>Optionally read job-alert messages that have the Gmail label you choose. Google's read-only permission is broader than the label-limited code, so enable this only if you trust the app author.</li>
     <li>The email test is the only current send feature: its code sends a test message (and possibly an app-created test PDF) to your own Gmail address. Google's Gmail send permission itself allows sending mail on your behalf. This version does not send application emails to employers.</li>
   </ul>
   <p><b>The app's code does not</b> read Gmail messages outside your chosen alert label, change Gmail, open your other Drive files or read your phone. Google's Gmail read permission itself is broader than that label-limited code. Google's Gmail send permission itself allows sending mail on your behalf; this version's code only uses it for the self-addressed test email and does not send applications to employers.</p>
